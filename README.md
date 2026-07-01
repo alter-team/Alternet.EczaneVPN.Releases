@@ -39,5 +39,7 @@ Releases are pushed here by the automation in the desktop repo
 
 | Asset | Purpose |
 |---|---|
-| `EczaneVpnSetup-<ver>.exe` | Full installer (app + .NET runtime + openvpn + wintun + driver) — first-time install |
-| `EczaneVpnSetup-<ver>-update.exe` | Update package (no runtime) — what the updater pulls |
+| `EczaneVpnSetup-<ver>.exe` | The installer (app + openvpn + wintun + driver; installs the .NET 10 runtime only if the machine lacks it). One file serves both first-install and update. |
+
+The release notes also carry the installer's **SHA256** — the client verifies the
+download before installing.
